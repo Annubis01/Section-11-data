@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T00:04:06.334098",
+    "last_updated": "2026-11-30T08:04:57.549285",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -100,17 +100,7 @@
     "years_on_platform": 3
   },
   "athlete_notes": null,
-  "alerts": [
-    {
-      "metric": "rhr",
-      "value": 77,
-      "severity": "warning",
-      "threshold": "\u2191\u22655bpm vs baseline (64)",
-      "context": "RHR 77 is 13bpm above baseline. Monitor \u2014 alarm if persists >2 days.",
-      "persistence_days": 1,
-      "tier": 1
-    }
-  ],
+  "alerts": [],
   "readiness_decision": {
     "recommendation": "modify",
     "priority": 2,
@@ -122,14 +112,14 @@
         "delta_pct": null
       },
       "rhr": {
-        "status": "red",
-        "value": 77,
-        "baseline_7d": 64,
-        "delta_bpm": 13
+        "status": "green",
+        "value": 61,
+        "baseline_7d": 61.7,
+        "delta_bpm": -0.7
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "red",
+        "hours": 3.9,
         "quality": null
       },
       "acwr": {
@@ -147,10 +137,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
+      "green": 3,
       "amber": 0,
       "red": 1,
-      "unavailable": 3
+      "unavailable": 2
     },
     "phase_context": {
       "phase": "Build",
@@ -161,15 +151,15 @@
     "race_week_defers": false,
     "modification": {
       "triggers": [
-        "rhr"
+        "sleep"
       ],
       "suggested_adjustments": {
-        "intensity": "reduce",
-        "volume": "preserve",
+        "intensity": "preserve",
+        "volume": "reduce",
         "cap_zone": null
       }
     },
-    "reason": "P2 signal count. 1 red (rhr), 0 amber ().",
+    "reason": "P2 signal count. 1 red (sleep), 0 amber ().",
     "alarm_refs": []
   },
   "history": {
@@ -248,11 +238,11 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 77,
+      "resting_hr": 61,
       "hrv": null,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 3.9,
+      "sleep_formatted": "3h54m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -270,7 +260,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 296,
+      "steps": 2985,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -311,11 +301,11 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 64,
+    "rhr_baseline_7d": 61.7,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 61.9,
+    "rhr_baseline_28d": 61.3,
     "latest_hrv": null,
-    "latest_rhr": 77,
+    "latest_rhr": 61,
     "acwr": 0.72,
     "acwr_interpretation": "undertraining",
     "monotony": 0.77,
@@ -678,7 +668,7 @@
     "p_max": 697,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-30T00:04:06.333176",
+    "calculation_timestamp": "2026-11-30T08:04:57.548346",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 7,
@@ -4241,11 +4231,11 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 77,
+      "resting_hr": 61,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 3.9,
+      "sleep_formatted": "3h54m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -4267,7 +4257,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 296,
+      "steps": 2985,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -4511,7 +4501,7 @@
     "total_tss": 531,
     "activities_count": 3,
     "avg_hrv": null,
-    "avg_resting_hr": 64.0
+    "avg_resting_hr": 61.7
   },
   "race_calendar": {
     "next_race": null,
