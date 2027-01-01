@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:37:28.477841",
+  "generated_at": "2027-01-01T18:30:50.179218",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -6888,6 +6888,53 @@
           "zone": 2,
           "training_load": 10.240748,
           "decoupling": 2.3133385
+        }
+      ]
+    },
+    {
+      "activity_id": "i230766340",
+      "date": "2027-01-01",
+      "type": "GravelRide",
+      "name": "Afternoon Gravel Ride Low Aerobic with Vera",
+      "interval_summary": [
+        "1x 11s 568w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 6368,
+          "avg_power": 67,
+          "max_power": 621,
+          "avg_hr": 108,
+          "max_hr": 136,
+          "avg_cadence": 35.417923,
+          "zone": 1,
+          "training_load": 42.309994,
+          "decoupling": -0.33377326
+        },
+        {
+          "type": "WORK",
+          "label": "11s@568w109rpm",
+          "duration_secs": 11,
+          "avg_power": 568,
+          "max_power": 634,
+          "avg_hr": 135,
+          "max_hr": 149,
+          "avg_cadence": 108.545456,
+          "zone": 7,
+          "training_load": 0.46550205,
+          "decoupling": 19.1511
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5149,
+          "avg_power": 48,
+          "max_power": 459,
+          "avg_hr": 107,
+          "max_hr": 160,
+          "avg_cadence": 24.960901,
+          "zone": 1,
+          "training_load": 26.184221
         }
       ]
     }
